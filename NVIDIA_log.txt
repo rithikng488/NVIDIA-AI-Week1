@@ -1,0 +1,10 @@
+NVIDIA • Week 1 • 2026-12-27T19:24:29+05:30
+Baseline 5/5
+Which represents missing data here? A) 0  B) None | Your answer B | Correct B | Zero counts as a mark.
+How many marks are valid? A) 4  B) 5 | Your answer A | Correct A | Skip the single None.
+What is the mean? A) 48  B) 60 | Your answer B | Correct B | 240 divided by 4 is 60.
+How many marks are at least 75? A) 2  B) 3 | Your answer A | Correct A | 80 and 90 qualify.
+What does len(valid) give? A) sum  B) count | Your answer B | Correct B | len counts list entries.
+Exercise: Clean a list of marks, count valid entries and calculate a mean
+Reflection: learned how to handle missing values, filter valid data, calculate the mean and use loops and conditional statements in Python
+
